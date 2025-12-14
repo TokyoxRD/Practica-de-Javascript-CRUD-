@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Gestor de Tareas</h1>
+        
+    
+        <div class="formulario">
+            <h2>Nueva Tarea</h2>
+            <form id="formTarea">
+                <input type="text" id="titulo" placeholder="Título de la tarea" required>
+                <input type="text" id="materia" placeholder="Materia (ej: Matemáticas)" required>
+                <input type="date" id="fecha" required>
+                
+                <select id="prioridad" required>
+                    <option value="">Selecciona prioridad</option>
+                    <option value="alta">Alta</option>
+                    <option value="media">Media</option>
+                    <option value="baja">Baja</option>
+                </select>
+                
+                <textarea id="descripcion" placeholder="Descripción de la tarea"></textarea>
+                
+                <div class="botones-form">
+                    <button type="submit" class="guardar"> Guardar Tarea</button>
+                    <button type="button" id="cancelar" class="cancelar"> Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+       
+        <div class="filtros">
+            <h2>Mis Tareas</h2>
+            <div class="controles">
+                <select id="filtroPrioridad">
+                    <option value="todas">Todas las prioridades</option>
+                    <option value="alta">Alta</option>
+                    <option value="media">Media</option>
+                    <option value="baja">Baja</option>
+                </select>
+                
+                <select id="ordenar">
+                    <option value="fecha">Ordenar por fecha</option>
+                    <option value="prioridad">Ordenar por prioridad</option>
+                </select>
+            </div>
+        </div>
+
+
+        <div id="listaTareas">
+            <p class="no-tareas">No hay tareas.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

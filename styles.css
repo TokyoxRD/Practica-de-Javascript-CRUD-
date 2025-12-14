@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #444;
+    margin-bottom: 15px;
+}
+
+
+.formulario {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.botones-form {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    flex: 1;
+}
+
+.guardar {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.cancelar {
+    background-color: #f44336;
+    color: white;
+}
+
+
+.filtros {
+    margin-bottom: 20px;
+}
+
+.controles {
+    display: flex;
+    gap: 10px;
+}
+
+.controles select {
+    flex: 1;
+}
+
+
+.tarea-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-left: 5px solid #ccc;
+}
+
+.tarea-card.alta {
+    border-left-color: #ff4444;
+}
+
+.tarea-card.media {
+    border-left-color: #ffaa00;
+}
+
+.tarea-card.baja {
+    border-left-color: #44aa44;
+}
+
+.tarea-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.tarea-titulo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.tarea-materia {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.tarea-fecha {
+    color: #666;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.tarea-descripcion {
+    color: #555;
+    margin: 10px 0;
+    line-height: 1.4;
+}
+
+.botones-tarea {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-editar {
+    background-color: #2196F3;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.btn-eliminar {
+    background-color: #ff4444;
+    color: white;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.no-tareas {
+    text-align: center;
+    color: #888;
+    font-style: italic;
+    padding: 20px;
+}
+
+
+@media (max-width: 600px) {
+    .controles {
+        flex-direction: column;
+    }
+    
+    .botones-form {
+        flex-direction: column;
+    }
+}
